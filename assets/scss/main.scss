@@ -1,0 +1,82 @@
+// Global styles
+@import "variables";
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family-base);
+    font-size: var(--font-size-base);
+    color: var(--color-text-primary);
+    background-color: var(--color-background);
+    margin: 0;
+    padding: 0;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0 0 var(--space-4) 0;
+    font-weight: var(--font-weight-bold);
+}
+
+p {
+    margin: 0 0 var(--space-2) 0;
+}
+
+// Layout styles
+.app-layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.masthead {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    padding: var(--space-2) var(--space-6);
+    border-bottom: 1px solid var(--color-border);
+    background-color: var(--color-masthead);
+    z-index: 100;
+    color: var(--color-text-masthead);
+
+    .masthead-content {
+        display: flex;
+        align-items: center;
+
+        .site-logo {
+            // specific padding since the Galaxy logo needs it to align with the title
+            padding-top: 0.3rem;
+        }
+
+        .site-title {
+            @extend .unselectable;
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: var(--font-weight-bold);
+            text-decoration: none;
+        }
+    }
+}
+
+.content {
+    flex: 1;
+    padding: var(--space-6);
+}
+
+// TODO: Consider moving these bootstrap-esque utility classes to a separate file
+.unselectable {
+    user-select: none;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    -webkit-user-select: none;
+    -o-user-select: none;
+}
