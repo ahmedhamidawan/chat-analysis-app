@@ -22,7 +22,7 @@ export default defineNuxtConfig({
         typeCheck: true,
     },
 
-    css: ["~/assets/scss/main.scss"],
+    css: ["~/assets/css/main.css", "~/assets/scss/main.scss"],
 
     vite: {
         css: {
@@ -34,5 +34,5 @@ export default defineNuxtConfig({
         },
     },
 
-    modules: ["@nuxt/image"],
+    modules: ["@nuxt/image", "@nuxt/ui"],
 });
